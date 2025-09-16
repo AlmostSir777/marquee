@@ -6,10 +6,10 @@ version: 2.2.1
 repository: https://github.com/marcelgarus/marquee
 
 environment:
-  sdk: '>=2.12.0 <4.0.0'
+  sdk: '>=3.0.0 <4.0.0'
 
 dependencies:
-  fading_edge_scrollview: ^3.0.0
+  fading_edge_scrollview: ^4.0.0
   flutter:
     sdk: flutter
 
